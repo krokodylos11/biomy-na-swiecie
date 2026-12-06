@@ -1,61 +1,176 @@
 
-/* POPRAWIONE USTAWIENIE ZABYTKÓW */
+/* USTAWIENIA CAŁEJ STRONY */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #b9ddf5;
+    color: #123b5a;
+}
+
+/* NAGŁÓWEK */
+
+header {
+    background: linear-gradient(120deg, #087eae, #159b72);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+/* MENU */
+
+nav {
+    background-color: #075b79;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+nav a:hover {
+    color: #8df0b5;
+}
+
+/* WSTĘP */
+
+.wstep {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #a4d2f0;
+}
+
+.wstep h2 {
+    color: #087eae;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.wstep p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+/* UKŁAD KART ZABYTKÓW */
 
 .zabytki {
-    display: grid !important;
-    grid-template-columns: repeat(3, 320px) !important;
-    justify-content: center !important;
-    justify-items: center !important;
-    align-items: stretch !important;
-    gap: 30px !important;
-    width: 100% !important;
-    max-width: 1100px !important;
-    margin: 40px auto !important;
-    padding: 0 15px !important;
+    display: grid;
+    grid-template-columns: repeat(3, 320px);
+    justify-content: center;
+    justify-items: center;
+    align-items: stretch;
+    gap: 30px;
+    width: 100%;
+    max-width: 1100px;
+    margin: 40px auto 50px;
+    padding: 0 15px;
 }
+
+/* KARTY */
 
 .karta {
-    display: flex !important;
-    flex-direction: column !important;
-    width: 320px !important;
-    max-width: 320px !important;
-    min-width: 0 !important;
-    background-color: #d3ebfa !important;
-    border-radius: 15px !important;
-    overflow: hidden !important;
-    text-align: center !important;
-    box-sizing: border-box !important;
+    display: flex;
+    flex-direction: column;
+    width: 320px;
+    max-width: 320px;
+    background-color: #d3ebfa;
+    border: 2px solid #3689bd;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: transform 0.3s;
 }
+
+.karta:hover {
+    transform: translateY(-7px);
+}
+
+/* WSZYSTKIE ZDJĘCIA JEDNAKOWE */
 
 .karta img {
-    display: block !important;
-    width: 320px !important;
-    max-width: 100% !important;
-    height: 210px !important;
-    min-height: 210px !important;
-    max-height: 210px !important;
-    object-fit: cover !important;
-    object-position: center !important;
-    margin: 0 auto !important;
-    padding: 0 !important;
+    display: block;
+    width: 100%;
+    height: 210px;
+    min-height: 210px;
+    max-height: 210px;
+    object-fit: cover;
+    object-position: center;
+    margin: 0 auto;
 }
+
+/* TYTUŁY */
 
 .karta h3 {
-    text-align: center !important;
-    padding: 15px !important;
+    color: #07805f;
+    font-size: 21px;
+    padding: 15px 10px 5px;
+    text-align: center;
 }
 
+/* OPISY */
+
 .karta p {
-    text-align: center !important;
-    padding: 0 15px 20px !important;
-    line-height: 1.6 !important;
+    padding: 10px 15px 20px;
+    line-height: 1.6;
+    font-size: 15px;
+    text-align: center;
+}
+
+/* O NAS */
+
+.onas {
+    background-color: #8fc5e9;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.onas h2 {
+    color: #087eae;
+    margin-bottom: 15px;
+    font-size: 27px;
+}
+
+.onas p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+/* STOPKA */
+
+footer {
+    background-color: #075b79;
+    color: white;
+    text-align: center;
+    padding: 22px;
 }
 
 /* TABLETY */
 
 @media (max-width: 1050px) {
     .zabytki {
-        grid-template-columns: repeat(2, 320px) !important;
+        grid-template-columns: repeat(2, 320px);
     }
 }
 
@@ -63,22 +178,20 @@
 
 @media (max-width: 700px) {
     .zabytki {
-        grid-template-columns: 320px !important;
+        grid-template-columns: minmax(0, 320px);
     }
 }
 
-/* MAŁE TELEFONY */
+/* BARDZO MAŁE TELEFONY */
 
 @media (max-width: 360px) {
     .zabytki {
-        grid-template-columns: minmax(0, 1fr) !important;
+        grid-template-columns: minmax(0, 1fr);
+        padding: 0 12px;
     }
 
     .karta {
-        width: 100% !important;
-    }
-
-    .karta img {
-        width: 100% !important;
+        width: 100%;
+        max-width: 100%;
     }
 }
