@@ -1,1 +1,1 @@
-# -wiatowe-zabytki
+# swiatowe-zabytki
