@@ -73,18 +73,23 @@ nav a:hover {
 .zabytki {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
+    justify-content: center;
+    justify-items: center;
+    gap: 30px;
     max-width: 1200px;
     margin: 20px auto 50px;
     padding: 0 20px;
 }
 
 .karta {
-    background-color: white;
+    background-color: blue;
     border-radius: 15px;
     overflow: hidden;
     box-shadow: 0 4px 12px rgba(0,0,0,0.12);
     transition: transform 0.3s;
+    width: 100%;
+    max-width: 360px;
+    text-align: center;
 }
 
 .karta:hover {
@@ -92,9 +97,12 @@ nav a:hover {
 }
 
 .karta img {
+    display: block;
     width: 100%;
     height: 210px;
     object-fit: cover;
+    object-position: center;
+    margin: 0 auto;
 }
 
 .karta h3 {
