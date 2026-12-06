@@ -7,87 +7,156 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #70d6ff, #c77dff, #ffafcc);
-    color: #333;
-    text-align: center;
+    background-color: #e8f5f2;
+    color: #23434a;
 }
 
+/* Nagłówek */
+
 header {
-    background: linear-gradient(90deg, #6930c3, #5390d9);
+    background: linear-gradient(120deg, #087eae, #159b72);
     color: white;
-    padding: 25px 10px;
+    text-align: center;
+    padding: 40px 20px;
 }
 
 header h1 {
-    font-size: 26px;
-    margin-bottom: 10px;
+    font-size: 38px;
+    margin-bottom: 12px;
 }
 
 header p {
-    font-size: 14px;
+    font-size: 18px;
 }
+
+/* Menu */
+
+nav {
+    background-color: #075b79;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+nav a:hover {
+    color: #8df0b5;
+}
+
+/* Wstęp */
+
+.wstep {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.wstep h2 {
+    color: #087eae;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.wstep p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+/* Karty zabytków */
 
 .zabytki {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 18px;
-    max-width: 850px;
-    margin: 25px auto;
-    padding: 10px;
+    gap: 25px;
+    max-width: 1200px;
+    margin: 20px auto 50px;
+    padding: 0 20px;
 }
 
 .karta {
-    background: #fff0f6;
-    border-radius: 14px;
-    padding: 12px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
     transition: transform 0.3s;
 }
 
 .karta:hover {
-    transform: translateY(-4px);
+    transform: translateY(-7px);
 }
 
-/* Wszystkie fotografie 100 x 100 */
 .karta img {
-    width: 100px;
-    height: 100px;
+    width: 100%;
+    height: 210px;
     object-fit: cover;
-    display: block;
-    margin: 0 auto;
-    border-radius: 10px;
 }
 
-.karta h2 {
-    color: #6930c3;
-    font-size: 15px;
-    margin: 10px 0 7px;
+.karta h3 {
+    color: #07805f;
+    font-size: 21px;
+    padding: 15px 15px 5px;
 }
 
 .karta p {
-    font-size: 12px;
-    line-height: 1.5;
+    padding: 10px 15px 20px;
+    line-height: 1.6;
+    font-size: 15px;
 }
+
+/* O stronie */
+
+.onas {
+    background-color: #c9eee0;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.onas h2 {
+    color: #087eae;
+    margin-bottom: 15px;
+    font-size: 27px;
+}
+
+.onas p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+/* Stopka */
 
 footer {
-    background: #6930c3;
+    background-color: #075b79;
     color: white;
-    padding: 18px;
-    margin-top: 20px;
+    text-align: center;
+    padding: 22px;
 }
 
-@media (max-width: 800px) {
+/* Dostosowanie do telefonów */
+
+@media (max-width: 850px) {
     .zabytki {
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
-@media (max-width: 450px) {
+@media (max-width: 550px) {
     .zabytki {
         grid-template-columns: 1fr;
     }
 
     header h1 {
-        font-size: 21px;
+        font-size: 29px;
+    }
+
+    nav a {
+        margin: 0 10px;
+        font-size: 15px;
     }
 }
