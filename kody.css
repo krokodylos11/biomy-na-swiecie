@@ -7,8 +7,8 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #e8f5f2;
-    color: #23434a;
+    background-color: #b9ddf5;
+    color: #123b5a;
 }
 
 /* Nagłówek */
@@ -54,6 +54,7 @@ nav a:hover {
 .wstep {
     text-align: center;
     padding: 40px 20px;
+    background-color: #a4d2f0;
 }
 
 .wstep h2 {
@@ -73,20 +74,15 @@ nav a:hover {
 .zabytki {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    justify-content: center;
     justify-items: center;
+    align-items: stretch;
     gap: 30px;
     max-width: 1200px;
-    margin: 20px auto 50px;
+    margin: 30px auto 50px;
     padding: 0 20px;
 }
 
 .karta {
-    background-color: blue;
-    border-radius: 15px;
-    overflow: hidden;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
-    transition: transform 0.3s;
     width: 100%;
     max-width: 360px;
     text-align: center;
@@ -99,7 +95,7 @@ nav a:hover {
 .karta img {
     display: block;
     width: 100%;
-    height: 210px;
+    height: 220px;
     object-fit: cover;
     object-position: center;
     margin: 0 auto;
@@ -120,7 +116,7 @@ nav a:hover {
 /* O stronie */
 
 .onas {
-    background-color: #c9eee0;
+    background-color: #8fc5e9;
     text-align: center;
     padding: 40px 20px;
 }
