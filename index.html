@@ -5,9 +5,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Biomy świata</title>
+    <title>Biomy świata | Poznaj naszą planetę</title>
 
-    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Poznaj biomy świata, ich klimat, roślinność i zwierzęta.">
+
+    <link rel="stylesheet" href="./style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
@@ -16,8 +21,8 @@
 
 <header class="hero" id="start">
 
-    <nav>
-        <div class="logo">🌍 BIOMY ŚWIATA</div>
+    <nav class="navigation">
+        <a href="#start" class="logo">🌍 BIOMY ŚWIATA</a>
 
         <ul>
             <li><a href="#start">Start</a></li>
@@ -27,31 +32,34 @@
     </nav>
 
     <div class="hero-content">
-        <p class="subtitle">POZNAJ NASZĄ PLANETĘ</p>
+        <span class="subtitle">POZNAJ NASZĄ PLANETĘ</span>
 
-        <h1>Fascynujący świat biomów</h1>
+        <h1>Odkryj niezwykły<br>świat biomów!</h1>
 
         <p>
-            Odkryj niezwykłe ekosystemy naszej planety.
-            Poznaj ich klimat, roślinność oraz zwierzęta.
+            Wyrusz w podróż przez najpiękniejsze zakątki Ziemi.
+            Poznaj niezwykłe krajobrazy, rośliny i zwierzęta.
         </p>
 
-        <a href="#biomy" class="button">ODKRYJ BIOMY ↓</a>
+        <a href="#biomy" class="button">POZNAJ BIOMY ↓</a>
     </div>
 
 </header>
 
 
+<main>
+
 <section class="about">
 
-    <p class="subtitle">ŚWIAT PRZYRODY</p>
+    <span class="subtitle">ŚWIAT PRZYRODY</span>
 
     <h2>Czym są biomy?</h2>
 
     <p>
-        Biomy to rozległe obszary Ziemi o podobnym klimacie,
-        charakterystycznej roślinności i świecie zwierząt.
-        Każdy z nich tworzy wyjątkowe środowisko życia.
+        Biomy to rozległe obszary Ziemi charakteryzujące się
+        podobnym klimatem, roślinnością i światem zwierząt.
+        Każdy z nich tworzy wyjątkowe środowisko życia
+        i jest ważną częścią naszej planety.
     </p>
 
 </section>
@@ -59,20 +67,24 @@
 
 <section class="biomes" id="biomy">
 
-    <p class="subtitle">RÓŻNORODNOŚĆ NASZEJ PLANETY</p>
+    <span class="subtitle">RÓŻNORODNOŚĆ NASZEJ PLANETY</span>
 
     <h2>Poznaj najważniejsze biomy</h2>
 
     <p class="description">
-        Sześć niezwykłych środowisk, które warto poznać.
+        Odkryj sześć niezwykłych środowisk naturalnych.
     </p>
 
 
     <div class="cards">
 
+        <!-- LAS TROPIKALNY -->
+
         <article class="card">
-            <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=1200"
-                 alt="Gęsty tropikalny las deszczowy">
+            <img
+                src="https://images.unsplash.com/photo-1718360421602-77bd3a3b4da2?auto=format&fit=crop&w=1200&q=85"
+                alt="Gęsta tropikalna dżungla"
+                loading="lazy">
 
             <div class="card-content">
                 <span class="tag">🌴 LAS TROPIKALNY</span>
@@ -80,18 +92,22 @@
                 <h3>Las tropikalny</h3>
 
                 <p>
-                    Występuje w strefie równikowej. Charakteryzuje się
-                    wysokimi temperaturami i obfitymi opadami przez cały rok.
-                    Rosną tu ogromne drzewa, paprocie i liany.
-                    Żyją małpy, tukany, jaguary i wiele innych zwierząt.
+                    Występuje w strefie równikowej. Przez cały rok
+                    panują tu wysokie temperatury i występują obfite
+                    opady. Rosną ogromne drzewa, paprocie i liany.
+                    Żyją tu małpy, tukany i jaguary.
                 </p>
             </div>
         </article>
 
 
+        <!-- PUSTYNIA -->
+
         <article class="card">
-            <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=1200"
-                 alt="Piaszczysta pustynia">
+            <img
+                src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=1200&q=85"
+                alt="Piaszczysta pustynia"
+                loading="lazy">
 
             <div class="card-content">
                 <span class="tag">🏜️ PUSTYNIA</span>
@@ -99,17 +115,21 @@
                 <h3>Pustynie</h3>
 
                 <p>
-                    Obszary o bardzo niewielkich opadach.
-                    Występują tu ekstremalne temperatury, a rośliny
-                    i zwierzęta przystosowały się do niedoboru wody.
+                    Obszary, na których występują bardzo małe opady.
+                    Rośliny i zwierzęta przystosowały się do
+                    niedoboru wody i trudnych warunków klimatycznych.
                 </p>
             </div>
         </article>
 
 
+        <!-- TAJGA -->
+
         <article class="card">
-            <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=1200"
-                 alt="Rozległy las iglasty">
+            <img
+                src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?w=1200&q=85"
+                alt="Gęsty las iglasty"
+                loading="lazy">
 
             <div class="card-content">
                 <span class="tag">🌲 TAJGA</span>
@@ -117,17 +137,21 @@
                 <h3>Tajga</h3>
 
                 <p>
-                    Rozległe lasy północnej półkuli.
-                    Dominują w nich drzewa iglaste, takie jak sosny,
-                    świerki i jodły. Zimy są długie i mroźne.
+                    Rozległe lasy iglaste północnej półkuli.
+                    Dominują w nich sosny, świerki i jodły.
+                    Zimy są długie i mroźne, a lata krótkie.
                 </p>
             </div>
         </article>
 
 
+        <!-- SAWANNA -->
+
         <article class="card">
-            <img src="https://images.unsplash.com/photo-1534177616072-ef7dc120449d?w=1200"
-                 alt="Afrykańska sawanna">
+            <img
+                src="https://images.unsplash.com/photo-1738701243287-df5b46011c2f?auto=format&fit=crop&w=1200&q=85"
+                alt="Żyrafa na afrykańskiej sawannie"
+                loading="lazy">
 
             <div class="card-content">
                 <span class="tag">🦁 SAWANNA</span>
@@ -135,17 +159,22 @@
                 <h3>Sawanna</h3>
 
                 <p>
-                    Trawiaste tereny tropikalne z pojedynczymi drzewami.
-                    Występują tu słonie, żyrafy, zebry, lwy i antylopy.
-                    Pora deszczowa przeplata się z porą suchą.
+                    Tropikalne obszary trawiaste z pojedynczymi
+                    drzewami i krzewami. Żyją tu słonie, żyrafy,
+                    zebry, lwy i antylopy. Występują pora sucha
+                    i pora deszczowa.
                 </p>
             </div>
         </article>
 
 
+        <!-- TUNDRA -->
+
         <article class="card">
-            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200"
-                 alt="Zimny górski krajobraz">
+            <img
+                src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200&q=85"
+                alt="Zimny krajobraz górski"
+                loading="lazy">
 
             <div class="card-content">
                 <span class="tag">❄️ TUNDRA</span>
@@ -153,7 +182,7 @@
                 <h3>Tundra</h3>
 
                 <p>
-                    Zimny biom z występującą wieczną zmarzliną.
+                    Zimny biom, w którym występuje wieczna zmarzlina.
                     Rosną tu mchy, porosty i niskie krzewy.
                     Można spotkać renifery i lisy polarne.
                 </p>
@@ -161,9 +190,13 @@
         </article>
 
 
+        <!-- STEP -->
+
         <article class="card">
-            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1200"
-                 alt="Rozległy step i trawiaste równiny">
+            <img
+                src="https://images.unsplash.com/photo-1785042379212-af7cb35739d9?auto=format&fit=crop&w=1200&q=85"
+                alt="Rozległy zielony step w Mongolii"
+                loading="lazy">
 
             <div class="card-content">
                 <span class="tag">🌾 STEP</span>
@@ -185,33 +218,41 @@
 
 <section class="fact" id="ciekawostki">
 
-    <div>
-        <p class="subtitle">CZY WIESZ, ŻE?</p>
+    <div class="fact-text">
 
-        <h2>Przyroda jest niezwykła!</h2>
+        <span class="subtitle">CZY WIESZ, ŻE?</span>
+
+        <h2>Nasza planeta jest wyjątkowa!</h2>
 
         <p>
             Lasy tropikalne należą do najbardziej różnorodnych
-            biologicznie ekosystemów na Ziemi.
-            Są domem dla ogromnej liczby gatunków roślin i zwierząt.
+            biologicznie ekosystemów na Ziemi. Są domem dla
+            ogromnej liczby gatunków roślin i zwierząt.
+            Dlatego tak ważna jest ich ochrona.
         </p>
+
     </div>
 
     <div class="planet">🌎</div>
 
 </section>
 
+</main>
+
 
 <footer>
+
     <h2>🌿 BIOMY ŚWIATA</h2>
 
     <p>Poznaj przyrodę. Dbaj o Ziemię. Chroń naszą planetę!</p>
 
+    <div class="footer-line"></div>
+
     <p class="copyright">
-        © 2026 | Projekt edukacyjny
+        © 2026 | Projekt edukacyjny o biomach świata
     </p>
+
 </footer>
 
 </body>
 </html>
-
