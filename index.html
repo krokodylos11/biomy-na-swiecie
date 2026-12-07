@@ -4,199 +4,141 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Odkrywaj najpiękniejsze miejsca na świecie.">
-    <title>Wonders of Earth | Odkryj świat</title>
+    <title>Biomy świata – niezwykła przyroda</title>
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-<header class="hero" id="home">
-
-    <nav class="navbar">
-        <a href="#home" class="logo">WONDERS<span>OF EARTH.</span></a>
-
-        <div class="nav-links">
-            <a href="#home">Start</a>
-            <a href="#places">Miejsca</a>
-            <a href="#nature">Natura</a>
-            <a href="#about">O nas</a>
-        </div>
-
-        <a href="#places" class="nav-button">Odkrywaj świat ↗</a>
+<header class="hero">
+    <nav>
+        <div class="logo">🌍 BIOMY ŚWIATA</div>
+        <ul>
+            <li><a href="#start">Strona główna</a></li>
+            <li><a href="#biomy">Biomy</a></li>
+            <li><a href="#ciekawostki">Ciekawostki</a></li>
+        </ul>
     </nav>
 
-    <div class="hero-content">
-        <span class="hero-tag">✦ PODRÓŻE, KTÓRE INSPIRUJĄ</span>
-
-        <h1>Świat jest<br>pełen <span>cudów.</span></h1>
-
+    <div class="hero-content" id="start">
+        <p class="subtitle">POZNAJ NASZĄ PLANETĘ</p>
+        <h1>Odkryj niezwykły<br>świat biomów!</h1>
         <p>
-            Od turkusowych oceanów po majestatyczne góry.
-            Poznaj miejsca, które zapierają dech w piersiach
-            i sprawiają, że chce się podróżować.
+            Od gorących pustyń po mroźną tundrę.
+            Poznaj fascynujące ekosystemy naszej planety.
         </p>
-
-        <a href="#places" class="main-button">Poznaj niezwykłe miejsca ↓</a>
-
-        <div class="hero-info">
-            <span>🌍 5 kontynentów</span>
-            <span>✈ Niezliczone przygody</span>
-        </div>
+        <a href="#biomy" class="btn">Odkrywaj biomy ↓</a>
     </div>
-
-    <div class="hero-bottom">
-        DISCOVER • EXPLORE • EXPERIENCE
-    </div>
-
 </header>
 
-<main>
-
-<section class="welcome" id="about">
-    <div class="welcome-text">
-        <span class="section-tag">WITAJ W ŚWIECIE PODRÓŻY</span>
-        <h2>Odkryj piękno naszej planety.</h2>
-    </div>
-
+<section class="intro">
+    <h2>Czym są biomy?</h2>
     <p>
-        Nasza planeta skrywa niezwykłe miejsca, które zachwycają
-        kolorami, krajobrazami i wyjątkową historią.
-        Wyrusz z nami w podróż i poznaj najpiękniejsze zakątki Ziemi.
+        Biomy to rozległe obszary Ziemi, które charakteryzują się
+        podobnym klimatem, roślinnością i światem zwierząt.
+        Każdy z nich tworzy wyjątkowe środowisko życia.
     </p>
 </section>
 
-<section class="places" id="places">
+<section class="biomes" id="biomy">
+    <h2>Poznaj najważniejsze biomy</h2>
+    <p class="section-desc">Każdy biom kryje w sobie niezwykłe tajemnice.</p>
 
-    <div class="section-heading">
-        <div>
-            <span class="section-tag">MIEJSCA, KTÓRE MUSISZ ZOBACZYĆ</span>
-            <h2>Odkryj najpiękniejsze zakątki</h2>
-        </div>
-        <span class="heading-number">01 / 06</span>
+    <div class="cards">
+
+        <article class="card">
+            <img src="https://images.unsplash.com/photo-1511497584788-876760111969?w=900" alt="Zielony las">
+            <div class="card-content">
+                <span class="tag green">🌳 Lasy</span>
+                <h3>Lasy równikowe</h3>
+                <p>
+                    Gorące i wilgotne obszary, w których rośnie
+                    ogromna liczba gatunków roślin i żyje wiele zwierząt.
+                </p>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=900" alt="Piaszczysta pustynia">
+            <div class="card-content">
+                <span class="tag orange">🏜️ Pustynie</span>
+                <h3>Pustynie</h3>
+                <p>
+                    Obszary o bardzo małych opadach. Rośliny i zwierzęta
+                    przystosowały się tu do niedoboru wody.
+                </p>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?w=900" alt="Las iglasty">
+            <div class="card-content">
+                <span class="tag darkgreen">🌲 Tajga</span>
+                <h3>Lasy iglaste</h3>
+                <p>
+                    Rozległe lasy północnej półkuli, zdominowane
+                    przez świerki, sosny i jodły.
+                </p>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900" alt="Rozległa sawanna">
+            <div class="card-content">
+                <span class="tag yellow">🦁 Sawanna</span>
+                <h3>Sawanny</h3>
+                <p>
+                    Trawiaste obszary z pojedynczymi drzewami.
+                    Zamieszkują je między innymi lwy, zebry i żyrafy.
+                </p>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900" alt="Góry pokryte śniegiem">
+            <div class="card-content">
+                <span class="tag blue">❄️ Tundra</span>
+                <h3>Tundra</h3>
+                <p>
+                    Zimny biom, w którym występują mchy, porosty
+                    i niskie krzewinki. Gleba często jest zamarznięta.
+                </p>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?w=900" alt="Zielone łąki">
+            <div class="card-content">
+                <span class="tag pink">🌾 Łąki i stepy</span>
+                <h3>Stepy</h3>
+                <p>
+                    Rozległe tereny porośnięte trawami,
+                    na których występuje niewiele drzew.
+                </p>
+            </div>
+        </article>
+
     </div>
-
-    <div class="places-grid">
-
-        <article class="place-card large">
-            <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=1200&q=85" alt="Kolorowe miasteczka Cinque Terre we Włoszech">
-            <div class="place-overlay">
-                <span>🇮🇹 WŁOCHY • EUROPA</span>
-                <h3>Cinque Terre</h3>
-                <p>Kolorowe miasteczka nad błękitnym Morzem Liguryjskim.</p>
-            </div>
-        </article>
-
-        <article class="place-card">
-            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=85" alt="Górskie jezioro i majestatyczne góry">
-            <div class="place-overlay">
-                <span>🏔️ NATURA</span>
-                <h3>Alpejskie krajobrazy</h3>
-                <p>Góry, jeziora i niezwykła cisza.</p>
-            </div>
-        </article>
-
-        <article class="place-card">
-            <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=900&q=85" alt="Tropikalna wyspa na Malediwach">
-            <div class="place-overlay">
-                <span>🇲🇻 MALEDIWY • AZJA</span>
-                <h3>Malediwy</h3>
-                <p>Rajskie plaże i turkusowa woda.</p>
-            </div>
-        </article>
-
-        <article class="place-card">
-            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=85" alt="Piękny krajobraz natury">
-            <div class="place-overlay">
-                <span>🌿 NATURA</span>
-                <h3>Dzika przyroda</h3>
-                <p>Piękno natury w najczystszej postaci.</p>
-            </div>
-        </article>
-
-        <article class="place-card">
-            <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=900&q=85" alt="Santorini w Grecji">
-            <div class="place-overlay">
-                <span>🇬🇷 GRECJA • EUROPA</span>
-                <h3>Santorini</h3>
-                <p>Białe domy, niebieskie kopuły i zachody słońca.</p>
-            </div>
-        </article>
-
-        <article class="place-card">
-            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=85" alt="Ośnieżone szczyty górskie">
-            <div class="place-overlay">
-                <span>⛰️ GÓRY</span>
-                <h3>Majestatyczne szczyty</h3>
-                <p>Krajobrazy, które pozostają w pamięci.</p>
-            </div>
-        </article>
-
-    </div>
-
 </section>
 
-<section class="nature" id="nature">
-
-    <div class="nature-image"></div>
-
-    <div class="nature-content">
-        <span class="section-tag">NIEZWYKŁA PLANETA</span>
-        <h2>Natura tworzy<br>najpiękniejsze dzieła.</h2>
+<section class="fact" id="ciekawostki">
+    <div>
+        <p class="subtitle">CZY WIESZ, ŻE?</p>
+        <h2>Nasza planeta jest pełna życia!</h2>
         <p>
-            Wodospady, pustynie, lasy tropikalne i niezwykłe
-            formacje skalne. Niektóre cuda świata nie zostały
-            stworzone przez człowieka, lecz przez samą naturę.
+            Lasy równikowe zajmują stosunkowo niewielką część
+            powierzchni lądów, ale są domem dla ogromnej
+            różnorodności gatunków.
         </p>
-        <a href="#inspiration" class="main-button">Czytaj ciekawostki ↗</a>
     </div>
-
+    <div class="fact-icon">🌎</div>
 </section>
-
-<section class="facts" id="inspiration">
-
-    <div class="section-heading centered">
-        <span class="section-tag">CZY WIESZ, ŻE?</span>
-        <h2>Świat pełen niespodzianek</h2>
-    </div>
-
-    <div class="facts-grid">
-
-        <div class="fact">
-            <span>🌊</span>
-            <h3>Ocean</h3>
-            <p>Oceany pokrywają około 71% powierzchni Ziemi.</p>
-        </div>
-
-        <div class="fact">
-            <span>🏔️</span>
-            <h3>Mount Everest</h3>
-            <p>To najwyższy szczyt świata nad poziomem morza.</p>
-        </div>
-
-        <div class="fact">
-            <span>🌳</span>
-            <h3>Amazonia</h3>
-            <p>Amazonia jest największym lasem deszczowym na świecie.</p>
-        </div>
-
-    </div>
-
-</section>
-
-<section class="inspiration">
-    <span>✦ TWOJA NASTĘPNA PRZYGODA ZACZYNA SIĘ TUTAJ</span>
-    <h2>Nie tylko marz o podróżach.<br>Odkrywaj świat!</h2>
-    <a href="#home" class="main-button">Wróć na górę ↑</a>
-</section>
-
-</main>
 
 <footer>
-    <a href="#home" class="logo">WONDERS<span>OF EARTH.</span></a>
-    <p>Piękno świata jest bliżej, niż myślisz.</p>
-    <p class="copyright">© 2026 Wonders of Earth | Projekt edukacyjny</p>
+    <h3>🌍 BIOMY ŚWIATA</h3>
+    <p>Poznaj, podziwiaj i chroń naszą planetę!</p>
+    <p class="copyright">© 2026 | Projekt edukacyjny o biomach</p>
 </footer>
 
 </body>
