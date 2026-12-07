@@ -4,121 +4,169 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Światowe Zabytki</title>
+    <meta name="description" content="Poznaj najpiękniejsze zabytki świata.">
+    <title>Światowe Zabytki | Podróż przez historię</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <header>
-        <h1>🌍 Światowe Zabytki</h1>
-        <p>Odkrywaj najpiękniejsze miejsca na naszej planecie!</p>
-    </header>
-
-    <nav>
-        <a href="#glowna">Strona główna</a>
-        <a href="#zabytki">Zabytki</a>
-        <a href="#historia">Historia</a>
-        <a href="#kontakt">Kontakt</a>
+<header class="hero" id="home">
+    <nav class="navbar">
+        <a href="#home" class="logo">WORLD<span>HISTORY</span></a>
+        <div class="nav-links">
+            <a href="#home">Strona główna</a>
+            <a href="#zabytki">Zabytki</a>
+            <a href="#onas">O projekcie</a>
+        </div>
     </nav>
 
-    <section class="hero" id="glowna">
-        <h2>Poznaj cuda świata!</h2>
-        <p>
-            Podróżuj przez kontynenty i odkrywaj niezwykłe
-            zabytki, które zachwycają ludzi od setek lat.
+    <div class="hero-content">
+        <p class="subtitle">ODKRYWAJ HISTORIĘ NASZEGO ŚWIATA</p>
+        <h1>Najpiękniejsze<br>zabytki świata</h1>
+        <p class="hero-description">
+            Poznaj niezwykłe miejsca, które opowiadają historię
+            dawnych cywilizacji i zachwycają ludzi na całym świecie.
         </p>
-        <a href="#zabytki" class="przycisk">Odkryj zabytki</a>
-    </section>
+        <a href="#zabytki" class="hero-button">Odkryj zabytki ↓</a>
+    </div>
+</header>
 
-    <section id="zabytki">
-        <h2 class="tytul">Najsłynniejsze zabytki świata</h2>
+<main>
 
-        <div class="kontener">
+<section class="intro" id="onas">
+    <p class="section-label">PODRÓŻ PRZEZ KONTYNENTY</p>
+    <h2>Historia zapisana w architekturze</h2>
+    <p>
+        Na świecie istnieją miejsca, które przetrwały setki,
+        a nawet tysiące lat. Każde z nich skrywa wyjątkową
+        historię, kulturę i tajemnice dawnych mieszkańców.
+        Zapraszamy w podróż po najwspanialszych zabytkach Ziemi.
+    </p>
+</section>
 
-            <div class="karta">
-                <img src="https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?w=800"
-                     alt="Piramidy w Egipcie">
-                <h3>Piramidy w Gizie</h3>
-                <p><strong>Kraj:</strong> Egipt</p>
+<section class="monuments" id="zabytki">
+    <div class="section-heading">
+        <p class="section-label">POZNAJ NASZE ZESTAWIENIE</p>
+        <h2>Najbardziej znane zabytki</h2>
+        <p>Odkryj niezwykłe budowle z różnych zakątków świata.</p>
+    </div>
+
+    <div class="cards">
+
+        <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Taj_Mahal_photo.jpg"
+                 alt="Taj Mahal w Agrze w Indiach">
+            <div class="card-content">
+                <span>INDIE • AZJA</span>
+                <h3>Taj Mahal</h3>
                 <p>
-                    Jedne z najbardziej znanych budowli starożytnego
-                    świata. Zostały wzniesione jako grobowce faraonów.
+                    Monumentalne mauzoleum z białego marmuru,
+                    zbudowane w XVII wieku przez cesarza
+                    Szahdżahana na pamiątkę ukochanej żony.
                 </p>
             </div>
+        </article>
 
-            <div class="karta">
-                <img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?w=800"
-                     alt="Koloseum w Rzymie">
-                <h3>Koloseum</h3>
-                <p><strong>Kraj:</strong> Włochy</p>
+        <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Eiffel_Tower_Paris.jpg"
+                 alt="Wieża Eiffla w Paryżu">
+            <div class="card-content">
+                <span>FRANCJA • EUROPA</span>
+                <h3>Wieża Eiffla</h3>
                 <p>
-                    Starożytny amfiteatr w Rzymie, w którym odbywały
-                    się widowiska i walki gladiatorów.
+                    Żelazna wieża w Paryżu, zbudowana na wystawę
+                    światową w 1889 roku. Jest jednym
+                    z najbardziej rozpoznawalnych symboli Francji.
                 </p>
             </div>
+        </article>
 
-            <div class="karta">
-                <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=800"
-                     alt="Wielki Mur Chiński">
+        <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Great_Wall_of_China.jpeg"
+                 alt="Wielki Mur Chiński">
+            <div class="card-content">
+                <span>CHINY • AZJA</span>
                 <h3>Wielki Mur Chiński</h3>
-                <p><strong>Kraj:</strong> Chiny</p>
                 <p>
-                    Ogromny system fortyfikacji zbudowany w celu
-                    ochrony chińskich państw i terytoriów.
+                    System fortyfikacji budowany przez wiele
+                    stuleci. Miał chronić chińskie terytoria
+                    przed najazdami.
                 </p>
             </div>
+        </article>
 
-            <div class="karta">
-                <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?w=800"
-                     alt="Machu Picchu">
+        <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Colosseum%2C_Rome.jpg"
+                 alt="Koloseum w Rzymie">
+            <div class="card-content">
+                <span>WŁOCHY • EUROPA</span>
+                <h3>Koloseum</h3>
+                <p>
+                    Starożytny amfiteatr w Rzymie, w którym
+                    odbywały się widowiska i walki gladiatorów.
+                    To symbol potęgi Imperium Rzymskiego.
+                </p>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Macchupicchu.jpg"
+                 alt="Machu Picchu w Peru">
+            <div class="card-content">
+                <span>PERU • AMERYKA POŁUDNIOWA</span>
                 <h3>Machu Picchu</h3>
-                <p><strong>Kraj:</strong> Peru</p>
                 <p>
                     Tajemnicze miasto Inków położone wysoko
-                    w peruwiańskich Andach.
+                    w peruwiańskich Andach. Zachwyca kamienną
+                    architekturą i górskim krajobrazem.
                 </p>
             </div>
+        </article>
 
-            <div class="karta">
-                <img src="https://images.unsplash.com/photo-1548013146-72479768bada?w=800"
-                     alt="Tadż Mahal">
-                <h3>Tadż Mahal</h3>
-                <p><strong>Kraj:</strong> Indie</p>
-                <p>
-                    Zachwycające mauzoleum z białego marmuru,
-                    będące symbolem miłości.
-                </p>
-            </div>
-
-            <div class="karta">
-                <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=800"
-                     alt="Zabytkowa architektura">
+        <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Petra%2CJordan.jpeg"
+                 alt="Petra i Skarbiec Al-Khazneh w Jordanii">
+            <div class="card-content">
+                <span>JORDANIA • AZJA</span>
                 <h3>Petra</h3>
-                <p><strong>Kraj:</strong> Jordania</p>
                 <p>
-                    Starożytne miasto wykute w różowych skałach,
-                    znane z niezwykłej architektury.
+                    Starożytne miasto wykute w różowych skałach.
+                    Jego najbardziej znanym zabytkiem jest
+                    monumentalny Skarbiec Al-Khazneh.
                 </p>
             </div>
+        </article>
 
-        </div>
-    </section>
+        <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/The_pyramids_of_Giza.jpg"
+                 alt="Piramidy w Gizie w Egipcie">
+            <div class="card-content">
+                <span>EGIPT • AFRYKA</span>
+                <h3>Piramidy w Gizie</h3>
+                <p>
+                    Monumentalne grobowce egipskich faraonów.
+                    Wielka Piramida Cheopsa jest jedynym
+                    zachowanym cudem starożytnego świata.
+                </p>
+            </div>
+        </article>
 
-    <section id="historia" class="historia">
-        <h2>Dlaczego warto poznawać zabytki?</h2>
-        <p>
-            Zabytki są niezwykłym świadectwem historii ludzkości.
-            Pokazują nam, jak żyli nasi przodkowie, jakie mieli
-            zwyczaje, wierzenia i osiągnięcia. Dzięki nim możemy
-            lepiej zrozumieć różnorodność kultur na całym świecie.
-        </p>
-    </section>
+    </div>
+</section>
 
-    <footer id="kontakt">
-        <h2>Światowe Zabytki</h2>
-        <p>Strona edukacyjna o najpiękniejszych zabytkach świata.</p>
-        <p>© 2026 Wszystkie prawa zastrzeżone</p>
-    </footer>
+<section class="quote">
+    <p>„Zabytki są mostem łączącym przeszłość z teraźniejszością”.</p>
+    <span>POZNAWAJ • ODKRYWAJ • PODZIWIAJ</span>
+</section>
+
+</main>
+
+<footer>
+    <h2>WORLD HISTORY</h2>
+    <p>Światowe zabytki – poznaj historię naszej planety.</p>
+    <p class="copyright">© 2026 Światowe Zabytki | Projekt edukacyjny</p>
+</footer>
 
 </body>
 </html>
