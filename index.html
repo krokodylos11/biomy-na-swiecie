@@ -4,141 +4,123 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Biomy świata – niezwykła przyroda</title>
+    <title>Biomy świata – odkryj naturę</title>
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-<header class="hero">
+<header class="hero" id="start">
     <nav>
         <div class="logo">🌍 BIOMY ŚWIATA</div>
         <ul>
-            <li><a href="#start">Strona główna</a></li>
+            <li><a href="#start">Start</a></li>
             <li><a href="#biomy">Biomy</a></li>
-            <li><a href="#ciekawostki">Ciekawostki</a></li>
+            <li><a href="#wiedza">Ciekawostki</a></li>
         </ul>
     </nav>
 
-    <div class="hero-content" id="start">
-        <p class="subtitle">POZNAJ NASZĄ PLANETĘ</p>
-        <h1>Odkryj niezwykły<br>świat biomów!</h1>
-        <p>
-            Od gorących pustyń po mroźną tundrę.
-            Poznaj fascynujące ekosystemy naszej planety.
-        </p>
-        <a href="#biomy" class="btn">Odkrywaj biomy ↓</a>
+    <div class="hero-content">
+        <span class="small-title">ODKRYJ PIĘKNO NASZEJ PLANETY</span>
+        <h1>Fascynujący<br>świat biomów</h1>
+        <p>Poznaj niezwykłe miejsca na Ziemi, różnorodność przyrody oraz zwierzęta i rośliny, które je zamieszkują.</p>
+        <a href="#biomy" class="button">POZNAJ BIOMY ↓</a>
     </div>
 </header>
 
-<section class="intro">
+<section class="about">
+    <span class="small-title">NASZA PLANETA</span>
     <h2>Czym są biomy?</h2>
     <p>
-        Biomy to rozległe obszary Ziemi, które charakteryzują się
-        podobnym klimatem, roślinnością i światem zwierząt.
-        Każdy z nich tworzy wyjątkowe środowisko życia.
+        Biomy to wielkie obszary Ziemi wyróżniające się charakterystycznym
+        klimatem, roślinnością i światem zwierząt. Każdy z nich jest
+        wyjątkowy i stanowi ważną część ziemskiego ekosystemu.
     </p>
 </section>
 
 <section class="biomes" id="biomy">
-    <h2>Poznaj najważniejsze biomy</h2>
-    <p class="section-desc">Każdy biom kryje w sobie niezwykłe tajemnice.</p>
+    <span class="small-title">RÓŻNORODNOŚĆ NATURY</span>
+    <h2>Odkryj najpiękniejsze biomy</h2>
+    <p class="description">Przenieś się w sześć niezwykłych zakątków naszej planety.</p>
 
     <div class="cards">
 
         <article class="card">
-            <img src="https://images.unsplash.com/photo-1511497584788-876760111969?w=900" alt="Zielony las">
+            <img src="https://images.unsplash.com/photo-1511497584788-876760111969?w=1200" alt="Gęsty zielony las">
             <div class="card-content">
-                <span class="tag green">🌳 Lasy</span>
+                <span class="tag green">🌳 BIOM LEŚNY</span>
                 <h3>Lasy równikowe</h3>
-                <p>
-                    Gorące i wilgotne obszary, w których rośnie
-                    ogromna liczba gatunków roślin i żyje wiele zwierząt.
-                </p>
+                <p>Gorące i wilgotne lasy o ogromnej różnorodności biologicznej. Występują w nich egzotyczne rośliny, małpy, papugi i wiele innych gatunków.</p>
             </div>
         </article>
 
         <article class="card">
-            <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=900" alt="Piaszczysta pustynia">
+            <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=1200" alt="Złote piaski pustyni">
             <div class="card-content">
-                <span class="tag orange">🏜️ Pustynie</span>
+                <span class="tag orange">🏜️ BIOM SUCHY</span>
                 <h3>Pustynie</h3>
-                <p>
-                    Obszary o bardzo małych opadach. Rośliny i zwierzęta
-                    przystosowały się tu do niedoboru wody.
-                </p>
+                <p>Obszary charakteryzujące się niewielkimi opadami. Żyją tu organizmy doskonale przystosowane do suszy i wysokich temperatur.</p>
             </div>
         </article>
 
         <article class="card">
-            <img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?w=900" alt="Las iglasty">
+            <img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?w=1200" alt="Zielony las iglasty">
             <div class="card-content">
-                <span class="tag darkgreen">🌲 Tajga</span>
-                <h3>Lasy iglaste</h3>
-                <p>
-                    Rozległe lasy północnej półkuli, zdominowane
-                    przez świerki, sosny i jodły.
-                </p>
+                <span class="tag forest">🌲 BIOM LEŚNY</span>
+                <h3>Tajga</h3>
+                <p>Ogromne lasy iglaste północnej półkuli. Dominują w nich sosny, świerki i jodły, a zimy są długie i mroźne.</p>
             </div>
         </article>
 
         <article class="card">
-            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900" alt="Rozległa sawanna">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200" alt="Rozległy krajobraz sawanny">
             <div class="card-content">
-                <span class="tag yellow">🦁 Sawanna</span>
-                <h3>Sawanny</h3>
-                <p>
-                    Trawiaste obszary z pojedynczymi drzewami.
-                    Zamieszkują je między innymi lwy, zebry i żyrafy.
-                </p>
+                <span class="tag yellow">🦁 BIOM TRAWIASTY</span>
+                <h3>Sawanna</h3>
+                <p>Tropikalne tereny trawiaste z pojedynczymi drzewami. Zamieszkują je słonie, żyrafy, zebry i drapieżniki.</p>
             </div>
         </article>
 
         <article class="card">
-            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900" alt="Góry pokryte śniegiem">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200" alt="Ośnieżone góry">
             <div class="card-content">
-                <span class="tag blue">❄️ Tundra</span>
+                <span class="tag blue">❄️ BIOM ZIMNY</span>
                 <h3>Tundra</h3>
-                <p>
-                    Zimny biom, w którym występują mchy, porosty
-                    i niskie krzewinki. Gleba często jest zamarznięta.
-                </p>
+                <p>Zimny obszar z wieczną zmarzliną. Występują tu mchy, porosty, niskie krzewy i zwierzęta odporne na mróz.</p>
             </div>
         </article>
 
         <article class="card">
-            <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?w=900" alt="Zielone łąki">
+            <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?w=1200" alt="Rozległe zielone łąki">
             <div class="card-content">
-                <span class="tag pink">🌾 Łąki i stepy</span>
+                <span class="tag pink">🌾 BIOM TRAWIASTY</span>
                 <h3>Stepy</h3>
-                <p>
-                    Rozległe tereny porośnięte trawami,
-                    na których występuje niewiele drzew.
-                </p>
+                <p>Rozległe obszary porośnięte trawami, z niewielką liczbą drzew. Występują tam między innymi gryzonie i duże roślinożercy.</p>
             </div>
         </article>
 
     </div>
 </section>
 
-<section class="fact" id="ciekawostki">
-    <div>
-        <p class="subtitle">CZY WIESZ, ŻE?</p>
-        <h2>Nasza planeta jest pełna życia!</h2>
+<section class="knowledge" id="wiedza">
+    <div class="knowledge-text">
+        <span class="small-title">CZY WIESZ, ŻE?</span>
+        <h2>Przyroda to prawdziwy skarb!</h2>
         <p>
-            Lasy równikowe zajmują stosunkowo niewielką część
-            powierzchni lądów, ale są domem dla ogromnej
-            różnorodności gatunków.
+            Lasy równikowe są jednymi z najbardziej różnorodnych
+            biologicznie miejsc na świecie. Występuje w nich
+            ogromna liczba gatunków roślin i zwierząt.
         </p>
     </div>
-    <div class="fact-icon">🌎</div>
+    <div class="planet">🌎</div>
 </section>
 
 <footer>
-    <h3>🌍 BIOMY ŚWIATA</h3>
-    <p>Poznaj, podziwiaj i chroń naszą planetę!</p>
-    <p class="copyright">© 2026 | Projekt edukacyjny o biomach</p>
+    <h2>🌿 BIOMY ŚWIATA</h2>
+    <p>Poznaj przyrodę. Dbaj o Ziemię. Chroń jej piękno.</p>
+    <div class="footer-line"></div>
+    <p class="copyright">© 2026 | Strona edukacyjna o biomach świata</p>
 </footer>
 
 </body>
