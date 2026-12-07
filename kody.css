@@ -1,197 +1,294 @@
 
-/* USTAWIENIA CAŁEJ STRONY */
+/* USTAWIENIA GŁÓWNE */
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: #b9ddf5;
-    color: #123b5a;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f7f5f0;
+    color: #242424;
+    line-height: 1.6;
 }
 
 /* NAGŁÓWEK */
 
-header {
-    background: linear-gradient(120deg, #087eae, #159b72);
+.hero {
+    min-height: 650px;
+    background:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.45)),
+        url("https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=2000&q=85");
+    background-size: cover;
+    background-position: center;
     color: white;
-    text-align: center;
-    padding: 40px 20px;
 }
 
-header h1 {
-    font-size: 38px;
-    margin-bottom: 12px;
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 28px 9%;
+    border-bottom: 1px solid rgba(255,255,255,0.25);
 }
 
-header p {
-    font-size: 18px;
+.logo {
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 2px;
 }
 
-/* MENU */
-
-nav {
-    background-color: #075b79;
-    text-align: center;
-    padding: 15px;
+.logo span {
+    color: #e6b76b;
 }
 
-nav a {
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
     color: white;
     text-decoration: none;
-    margin: 0 20px;
-    font-weight: bold;
-    font-size: 17px;
+    font-size: 14px;
+    transition: 0.3s;
 }
 
-nav a:hover {
-    color: #8df0b5;
+.nav-links a:hover {
+    color: #e6b76b;
+}
+
+.hero-content {
+    max-width: 850px;
+    padding: 130px 9% 100px;
+}
+
+.subtitle,
+.section-label {
+    color: #bd8c48;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 76px);
+    line-height: 1.1;
+    margin: 22px 0;
+}
+
+.hero-description {
+    max-width: 550px;
+    color: #eeeeee;
+    font-size: 17px;
+    margin-bottom: 35px;
+}
+
+.hero-button {
+    display: inline-block;
+    background: #bd8c48;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background: #94672f;
+    transform: translateY(-3px);
 }
 
 /* WSTĘP */
 
-.wstep {
+.intro {
     text-align: center;
-    padding: 40px 20px;
-    background-color: #a4d2f0;
-}
-
-.wstep h2 {
-    color: #087eae;
-    font-size: 28px;
-    margin-bottom: 15px;
-}
-
-.wstep p {
-    max-width: 700px;
+    padding: 90px 20px;
+    max-width: 850px;
     margin: auto;
-    line-height: 1.7;
 }
 
-/* UKŁAD KART ZABYTKÓW */
+.intro h2,
+.section-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    margin: 15px 0;
+}
 
-.zabytki {
+.intro > p:last-child {
+    color: #666;
+    font-size: 16px;
+}
+
+/* ZABYTKI */
+
+.monuments {
+    padding: 75px 9%;
+    background: #eeeae2;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading > p:last-child {
+    color: #777;
+}
+
+.cards {
     display: grid;
-    grid-template-columns: repeat(3, 320px);
-    justify-content: center;
-    justify-items: center;
-    align-items: stretch;
+    grid-template-columns: repeat(3, 1fr);
     gap: 30px;
-    width: 100%;
-    max-width: 1100px;
-    margin: 40px auto 50px;
-    padding: 0 15px;
 }
 
-/* KARTY */
-
-.karta {
-    display: flex;
-    flex-direction: column;
-    width: 320px;
-    max-width: 320px;
-    background-color: #d3ebfa;
-    border: 2px solid #3689bd;
-    border-radius: 15px;
+.card {
+    background: white;
+    border-radius: 8px;
     overflow: hidden;
-    text-align: center;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-    transition: transform 0.3s;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+    transition: transform 0.3s, box-shadow 0.3s;
 }
 
-.karta:hover {
-    transform: translateY(-7px);
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
 }
 
-/* WSZYSTKIE ZDJĘCIA JEDNAKOWE */
-
-.karta img {
-    display: block;
+.card img {
     width: 100%;
-    height: 210px;
-    min-height: 210px;
-    max-height: 210px;
+    height: 245px;
     object-fit: cover;
-    object-position: center;
-    margin: 0 auto;
+    display: block;
+    transition: transform 0.4s;
 }
 
-/* TYTUŁY */
+.card:hover img {
+    transform: scale(1.04);
+}
 
-.karta h3 {
-    color: #07805f;
-    font-size: 21px;
-    padding: 15px 10px 5px;
+.card-content {
+    padding: 25px;
+}
+
+.card-content span {
+    color: #b38343;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.card-content h3 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    margin: 10px 0;
+}
+
+.card-content p {
+    color: #666;
+    font-size: 14px;
+}
+
+/* CYTAT */
+
+.quote {
     text-align: center;
+    padding: 85px 20px;
+    background: #282a29;
+    color: white;
 }
 
-/* OPISY */
-
-.karta p {
-    padding: 10px 15px 20px;
-    line-height: 1.6;
-    font-size: 15px;
-    text-align: center;
+.quote p {
+    font-family: Georgia, serif;
+    font-size: clamp(22px, 4vw, 34px);
+    font-style: italic;
+    margin-bottom: 20px;
 }
 
-/* O NAS */
-
-.onas {
-    background-color: #8fc5e9;
-    text-align: center;
-    padding: 40px 20px;
-}
-
-.onas h2 {
-    color: #087eae;
-    margin-bottom: 15px;
-    font-size: 27px;
-}
-
-.onas p {
-    max-width: 750px;
-    margin: auto;
-    line-height: 1.7;
+.quote span {
+    color: #d3a35f;
+    letter-spacing: 3px;
+    font-size: 12px;
 }
 
 /* STOPKA */
 
 footer {
-    background-color: #075b79;
+    background: #171918;
     color: white;
     text-align: center;
-    padding: 22px;
+    padding: 45px 20px;
 }
 
-/* TABLETY */
+footer h2 {
+    color: #d3a35f;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
 
-@media (max-width: 1050px) {
-    .zabytki {
-        grid-template-columns: repeat(2, 320px);
+footer p {
+    color: #bbb;
+    font-size: 14px;
+}
+
+.copyright {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #444;
+}
+
+/* WERSJA NA TELEFONY */
+
+@media (max-width: 900px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .monuments {
+        padding: 60px 5%;
     }
 }
 
-/* TELEFONY */
-
-@media (max-width: 700px) {
-    .zabytki {
-        grid-template-columns: minmax(0, 320px);
-    }
-}
-
-/* BARDZO MAŁE TELEFONY */
-
-@media (max-width: 360px) {
-    .zabytki {
-        grid-template-columns: minmax(0, 1fr);
-        padding: 0 12px;
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
     }
 
-    .karta {
-        width: 100%;
-        max-width: 100%;
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 600px;
+    }
+
+    .hero-content {
+        padding: 120px 7% 70px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .intro {
+        padding: 65px 25px;
+    }
+
+    .intro h2,
+    .section-heading h2 {
+        font-size: 29px;
+    }
+
+    .card img {
+        height: 230px;
     }
 }
