@@ -8,32 +8,40 @@
 
 body {
     font-family: 'Poppins', sans-serif;
-    background: #10291f;
-    color: #ffffff;
+    background: #174b2d;
+    color: white;
 }
 
-/* GŁÓWNY NAGŁÓWEK */
+/* GŁÓWNA CZĘŚĆ STRONY */
 
 .hero {
     min-height: 750px;
+
     background:
-        linear-gradient(90deg, rgba(5,25,17,.88), rgba(5,25,17,.2)),
+        linear-gradient(
+            90deg,
+            rgba(5, 35, 18, 0.88),
+            rgba(5, 35, 18, 0.25)
+        ),
         url("https://images.unsplash.com/photo-1448375240586-882707db888b?w=2000")
         center/cover no-repeat;
 }
+
+/* MENU */
 
 nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
+
     padding: 35px 9%;
-    border-bottom: 1px solid rgba(255,255,255,.15);
+
+    background: rgba(8, 39, 21, 0.35);
 }
 
 .logo {
     font-size: 27px;
     font-weight: 800;
-    letter-spacing: 1px;
 }
 
 nav ul {
@@ -45,24 +53,26 @@ nav ul {
 nav a {
     text-decoration: none;
     color: white;
-    font-size: 17px;
+    font-size: 18px;
     font-weight: 600;
-    transition: .3s;
+    transition: 0.3s;
 }
 
 nav a:hover {
-    color: #b6e77b;
+    color: #b7ee82;
 }
+
+/* NAPISY GŁÓWNE */
 
 .hero-content {
-    padding: 150px 10%;
-    max-width: 1000px;
+    padding: 155px 10%;
+    max-width: 1050px;
 }
 
-.small-title {
-    color: #b8e77d;
+.subtitle {
+    color: #c1ee86;
     font-size: 15px;
-    font-weight: 700;
+    font-weight: 800;
     letter-spacing: 4px;
 }
 
@@ -75,204 +85,256 @@ nav a:hover {
 
 .hero-content p {
     font-size: 21px;
-    line-height: 1.8;
-    max-width: 650px;
-    color: #e2eee3;
+    line-height: 1.9;
+    max-width: 680px;
+    color: #edf5e9;
 }
 
 .button {
     display: inline-block;
     margin-top: 40px;
-    background: #a9dc70;
-    color: #183722;
+    padding: 20px 38px;
+
+    background: #b4e879;
+    color: #174326;
+
     text-decoration: none;
-    padding: 19px 36px;
     border-radius: 40px;
+
     font-size: 17px;
     font-weight: 800;
-    transition: .3s;
+
+    transition: 0.3s;
 }
 
 .button:hover {
-    background: #ffffff;
+    background: white;
     transform: translateY(-5px);
 }
 
-/* SEKCJA O BIOMACH */
+/* WSTĘP */
 
 .about {
-    text-align: center;
+    background: #205b35;
     padding: 110px 15%;
-    background: #193b2b;
+    text-align: center;
 }
 
 .about h2 {
     font-size: 48px;
-    margin: 20px 0;
+    margin: 22px 0;
 }
 
 .about p {
     font-size: 20px;
     line-height: 2;
-    color: #c3d5c7;
+    color: #e0eee2;
     max-width: 1000px;
     margin: auto;
 }
 
-/* GALERIA BIOMÓW */
+/* SEKCJA BIOMÓW */
 
 .biomes {
-    background: #10291f;
+    background: #174b2d;
     padding: 110px 9%;
     text-align: center;
 }
 
 .biomes h2 {
     font-size: 48px;
-    margin-top: 20px;
+    margin-top: 22px;
 }
 
 .description {
-    font-size: 19px;
-    color: #b7c9bc;
-    margin-top: 15px;
-    margin-bottom: 75px;
+    font-size: 20px;
+    color: #d3e8d6;
+    margin-top: 18px;
+    margin-bottom: 80px;
 }
 
-/* WIĘKSZE ODSTĘPY MIĘDZY ZDJĘCIAMI */
+/* UKŁAD ZDJĘĆ */
 
 .cards {
     display: grid;
+
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    column-gap: 65px;
-    row-gap: 75px;
+
+    column-gap: 75px;
+    row-gap: 85px;
+
     text-align: left;
 }
 
+/* KARTY */
+
 .card {
-    background: #204333;
-    border-radius: 24px;
+    background: #286b40;
+
+    border-radius: 25px;
     overflow: hidden;
-    border: 1px solid rgba(255,255,255,.1);
-    box-shadow: 0 15px 35px rgba(0,0,0,.25);
-    transition: .4s;
+
+    border: 2px solid rgba(255,255,255,0.12);
+
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+
+    transition: 0.4s;
 }
 
 .card:hover {
     transform: translateY(-12px);
-    box-shadow: 0 25px 45px rgba(0,0,0,.4);
+    box-shadow: 0 25px 45px rgba(0,0,0,0.35);
 }
+
+/* ZDJĘCIA */
 
 .card img {
     display: block;
+
     width: 100%;
-    height: 330px;
+    height: 340px;
+
     object-fit: cover;
-    transition: .5s;
+
+    transition: 0.5s;
 }
 
 .card:hover img {
     transform: scale(1.04);
 }
 
+/* TEKST POD ZDJĘCIAMI */
+
 .card-content {
-    padding: 35px;
+    padding: 38px;
 }
 
 .tag {
     display: inline-block;
-    padding: 9px 16px;
+
+    padding: 10px 17px;
+
     border-radius: 30px;
+
     font-size: 13px;
     font-weight: 800;
+
+    margin-bottom: 22px;
+}
+
+.green {
+    background: #c3edb5;
+    color: #18552c;
+}
+
+.orange {
+    background: #ffce99;
+    color: #81400c;
+}
+
+.forest {
+    background: #b8e3c4;
+    color: #185536;
+}
+
+.yellow {
+    background: #f9e89b;
+    color: #775c08;
+}
+
+.blue {
+    background: #b4dcf7;
+    color: #164b78;
+}
+
+.pink {
+    background: #f4bdd0;
+    color: #7d3150;
+}
+
+.card h3 {
+    font-size: 32px;
+    color: #d8f3b9;
     margin-bottom: 20px;
 }
 
-.green { background: #b5e8b3; color: #18582b; }
-.orange { background: #ffcf9b; color: #82420d; }
-.forest { background: #b6dfc3; color: #185536; }
-.yellow { background: #f9e89b; color: #775c08; }
-.blue { background: #a9d8f6; color: #164b78; }
-.pink { background: #f4b9ce; color: #7d3150; }
-
-.card h3 {
-    font-size: 31px;
-    margin-bottom: 18px;
-    color: #d3f0b4;
-}
-
 .card p {
-    color: #d0dfd4;
-    font-size: 17px;
+    color: #e0eee3;
+    font-size: 18px;
     line-height: 1.9;
 }
 
-/* CIEKAWOSTKA */
+/* CIEKAWOSTKI */
 
-.knowledge {
-    padding: 100px 12%;
-    background: linear-gradient(120deg, #286344, #477f48);
+.fact {
+    background: #286b40;
+
+    padding: 105px 12%;
+
     display: flex;
     justify-content: space-between;
     align-items: center;
+
     gap: 50px;
 }
 
-.knowledge-text {
+.fact-text {
     max-width: 750px;
 }
 
-.knowledge h2 {
-    font-size: 45px;
-    margin: 20px 0;
+.fact h2 {
+    font-size: 46px;
+    margin: 22px 0;
 }
 
-.knowledge p {
-    font-size: 19px;
+.fact p {
+    font-size: 20px;
     line-height: 2;
-    color: #e0eee0;
+    color: #e2efe4;
 }
 
 .planet {
-    font-size: 145px;
+    font-size: 150px;
 }
 
 /* STOPKA */
 
 footer {
-    background: #091b14;
+    background: #0c301c;
     padding: 65px 20px;
     text-align: center;
 }
 
 footer h2 {
-    font-size: 30px;
-    margin-bottom: 15px;
+    font-size: 32px;
+    margin-bottom: 18px;
 }
 
 footer p {
+    color: #d1e2d5;
     font-size: 17px;
-    color: #bfd0c3;
 }
 
-.footer-line {
-    width: 100px;
-    height: 3px;
-    background: #a9dc70;
+.line {
+    width: 110px;
+    height: 4px;
+    background: #b4e879;
     margin: 30px auto;
+    border-radius: 5px;
 }
 
 .copyright {
     font-size: 14px;
-    color: #82988a;
+    color: #a7c3ae;
 }
 
 /* TABLETY */
 
 @media (max-width: 900px) {
+
     .cards {
         column-gap: 30px;
-        row-gap: 40px;
+        row-gap: 45px;
     }
 
     .card img {
@@ -283,14 +345,15 @@ footer p {
         gap: 20px;
     }
 
-    .knowledge {
-        padding: 75px 8%;
+    .card-content {
+        padding: 25px;
     }
 }
 
 /* TELEFONY */
 
 @media (max-width: 650px) {
+
     nav {
         flex-direction: column;
         gap: 25px;
@@ -299,7 +362,7 @@ footer p {
     nav ul {
         flex-wrap: wrap;
         justify-content: center;
-        gap: 18px;
+        gap: 20px;
     }
 
     .hero {
@@ -311,7 +374,7 @@ footer p {
     }
 
     .hero h1 {
-        font-size: 52px;
+        font-size: 48px;
     }
 
     .hero-content p {
@@ -341,24 +404,24 @@ footer p {
     }
 
     .card img {
-        height: 260px;
-    }
-
-    .card-content {
-        padding: 27px;
+        height: 270px;
     }
 
     .card h3 {
-        font-size: 27px;
+        font-size: 28px;
     }
 
-    .knowledge {
+    .card p {
+        font-size: 16px;
+    }
+
+    .fact {
         flex-direction: column;
         text-align: center;
         padding: 75px 8%;
     }
 
-    .knowledge h2 {
+    .fact h2 {
         font-size: 34px;
     }
 
