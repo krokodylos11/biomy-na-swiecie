@@ -8,268 +8,361 @@
 
 body {
     font-family: 'Poppins', sans-serif;
-    background: #f5f8f2;
-    color: #24352b;
+    background: #10291f;
+    color: #ffffff;
 }
 
-/* NAGŁÓWEK */
+/* GŁÓWNY NAGŁÓWEK */
 
 .hero {
-    min-height: 620px;
+    min-height: 750px;
     background:
-        linear-gradient(90deg, rgba(0,30,20,.8), rgba(0,0,0,.15)),
-        url("https://images.unsplash.com/photo-1448375240586-882707db888b?w=1800")
-        center/cover;
-    color: white;
+        linear-gradient(90deg, rgba(5,25,17,.88), rgba(5,25,17,.2)),
+        url("https://images.unsplash.com/photo-1448375240586-882707db888b?w=2000")
+        center/cover no-repeat;
 }
 
 nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 25px 8%;
+    padding: 35px 9%;
+    border-bottom: 1px solid rgba(255,255,255,.15);
 }
 
 .logo {
-    font-size: 23px;
+    font-size: 27px;
     font-weight: 800;
+    letter-spacing: 1px;
 }
 
 nav ul {
     display: flex;
-    gap: 30px;
+    gap: 45px;
     list-style: none;
 }
 
 nav a {
-    color: white;
     text-decoration: none;
-    font-weight: 500;
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
     transition: .3s;
 }
 
 nav a:hover {
-    color: #b7ef8b;
+    color: #b6e77b;
 }
 
 .hero-content {
-    padding: 130px 10%;
-    max-width: 800px;
+    padding: 150px 10%;
+    max-width: 1000px;
 }
 
-.subtitle {
-    color: #b6e989;
+.small-title {
+    color: #b8e77d;
+    font-size: 15px;
     font-weight: 700;
-    letter-spacing: 3px;
-    margin-bottom: 15px;
+    letter-spacing: 4px;
 }
 
 .hero h1 {
-    font-size: clamp(42px, 6vw, 72px);
-    line-height: 1.15;
-    margin-bottom: 20px;
+    font-size: clamp(55px, 7vw, 90px);
+    line-height: 1.12;
+    margin: 25px 0;
+    font-weight: 800;
 }
 
 .hero-content p {
-    font-size: 17px;
+    font-size: 21px;
     line-height: 1.8;
-    max-width: 550px;
+    max-width: 650px;
+    color: #e2eee3;
 }
 
-.btn {
+.button {
     display: inline-block;
-    margin-top: 30px;
-    background: #a5d86e;
-    color: #203b25;
-    padding: 14px 28px;
-    border-radius: 30px;
+    margin-top: 40px;
+    background: #a9dc70;
+    color: #183722;
     text-decoration: none;
-    font-weight: 700;
+    padding: 19px 36px;
+    border-radius: 40px;
+    font-size: 17px;
+    font-weight: 800;
     transition: .3s;
 }
 
-.btn:hover {
-    background: white;
-    transform: translateY(-4px);
+.button:hover {
+    background: #ffffff;
+    transform: translateY(-5px);
 }
 
-/* WSTĘP */
+/* SEKCJA O BIOMACH */
 
-.intro {
+.about {
     text-align: center;
-    padding: 80px 15%;
+    padding: 110px 15%;
+    background: #193b2b;
 }
 
-.intro h2,
-.biomes h2 {
-    font-size: 36px;
-    margin-bottom: 20px;
-    color: #245c3b;
+.about h2 {
+    font-size: 48px;
+    margin: 20px 0;
 }
 
-.intro p {
-    line-height: 1.9;
-    font-size: 16px;
-    max-width: 850px;
+.about p {
+    font-size: 20px;
+    line-height: 2;
+    color: #c3d5c7;
+    max-width: 1000px;
     margin: auto;
-    color: #607066;
 }
 
-/* KARTY BIOMÓW */
+/* GALERIA BIOMÓW */
 
 .biomes {
-    padding: 65px 8%;
+    background: #10291f;
+    padding: 110px 9%;
     text-align: center;
-    background: #edf4e9;
 }
 
-.section-desc {
-    color: #718076;
-    margin-bottom: 40px;
+.biomes h2 {
+    font-size: 48px;
+    margin-top: 20px;
 }
+
+.description {
+    font-size: 19px;
+    color: #b7c9bc;
+    margin-top: 15px;
+    margin-bottom: 75px;
+}
+
+/* WIĘKSZE ODSTĘPY MIĘDZY ZDJĘCIAMI */
 
 .cards {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 28px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 65px;
+    row-gap: 75px;
     text-align: left;
 }
 
 .card {
-    background: white;
-    border-radius: 18px;
+    background: #204333;
+    border-radius: 24px;
     overflow: hidden;
-    box-shadow: 0 8px 25px rgba(0,0,0,.07);
-    transition: .3s;
+    border: 1px solid rgba(255,255,255,.1);
+    box-shadow: 0 15px 35px rgba(0,0,0,.25);
+    transition: .4s;
 }
 
 .card:hover {
-    transform: translateY(-9px);
-    box-shadow: 0 15px 35px rgba(0,0,0,.13);
+    transform: translateY(-12px);
+    box-shadow: 0 25px 45px rgba(0,0,0,.4);
 }
 
 .card img {
+    display: block;
     width: 100%;
-    height: 220px;
+    height: 330px;
     object-fit: cover;
+    transition: .5s;
+}
+
+.card:hover img {
+    transform: scale(1.04);
 }
 
 .card-content {
-    padding: 24px;
+    padding: 35px;
 }
 
 .tag {
     display: inline-block;
-    padding: 6px 13px;
-    border-radius: 20px;
-    font-size: 12px;
-    font-weight: 700;
-    margin-bottom: 12px;
+    padding: 9px 16px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 800;
+    margin-bottom: 20px;
 }
 
-.green { background: #d9f3d9; color: #26753d; }
-.orange { background: #ffe4c5; color: #b86a21; }
-.darkgreen { background: #d5e9dd; color: #286044; }
-.yellow { background: #fff1bd; color: #94700a; }
-.blue { background: #dceeff; color: #27669a; }
-.pink { background: #fbe0e6; color: #a34661; }
+.green { background: #b5e8b3; color: #18582b; }
+.orange { background: #ffcf9b; color: #82420d; }
+.forest { background: #b6dfc3; color: #185536; }
+.yellow { background: #f9e89b; color: #775c08; }
+.blue { background: #a9d8f6; color: #164b78; }
+.pink { background: #f4b9ce; color: #7d3150; }
 
 .card h3 {
-    font-size: 22px;
-    margin-bottom: 12px;
-    color: #245c3b;
+    font-size: 31px;
+    margin-bottom: 18px;
+    color: #d3f0b4;
 }
 
 .card p {
-    color: #718076;
-    font-size: 14px;
-    line-height: 1.8;
+    color: #d0dfd4;
+    font-size: 17px;
+    line-height: 1.9;
 }
 
 /* CIEKAWOSTKA */
 
-.fact {
+.knowledge {
+    padding: 100px 12%;
+    background: linear-gradient(120deg, #286344, #477f48);
     display: flex;
-    align-items: center;
     justify-content: space-between;
-    gap: 30px;
-    padding: 80px 12%;
-    background: linear-gradient(120deg, #245c3b, #438c58);
-    color: white;
+    align-items: center;
+    gap: 50px;
 }
 
-.fact h2 {
-    font-size: 34px;
-    margin-bottom: 18px;
+.knowledge-text {
+    max-width: 750px;
 }
 
-.fact p {
-    line-height: 1.9;
-    max-width: 650px;
+.knowledge h2 {
+    font-size: 45px;
+    margin: 20px 0;
 }
 
-.fact-icon {
-    font-size: 110px;
+.knowledge p {
+    font-size: 19px;
+    line-height: 2;
+    color: #e0eee0;
+}
+
+.planet {
+    font-size: 145px;
 }
 
 /* STOPKA */
 
 footer {
-    background: #183c2b;
-    color: white;
+    background: #091b14;
+    padding: 65px 20px;
     text-align: center;
-    padding: 45px 20px;
 }
 
-footer h3 {
-    font-size: 25px;
-    margin-bottom: 10px;
+footer h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+footer p {
+    font-size: 17px;
+    color: #bfd0c3;
+}
+
+.footer-line {
+    width: 100px;
+    height: 3px;
+    background: #a9dc70;
+    margin: 30px auto;
 }
 
 .copyright {
-    margin-top: 25px;
-    color: #a8c0af;
-    font-size: 13px;
+    font-size: 14px;
+    color: #82988a;
 }
 
-/* TELEFONY I TABLETY */
+/* TABLETY */
 
 @media (max-width: 900px) {
     .cards {
-        grid-template-columns: repeat(2, 1fr);
+        column-gap: 30px;
+        row-gap: 40px;
     }
 
-    nav {
-        flex-direction: column;
-        gap: 20px;
-    }
-}
-
-@media (max-width: 600px) {
-    .cards {
-        grid-template-columns: 1fr;
+    .card img {
+        height: 260px;
     }
 
     nav ul {
-        gap: 14px;
+        gap: 20px;
+    }
+
+    .knowledge {
+        padding: 75px 8%;
+    }
+}
+
+/* TELEFONY */
+
+@media (max-width: 650px) {
+    nav {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    nav ul {
         flex-wrap: wrap;
         justify-content: center;
+        gap: 18px;
+    }
+
+    .hero {
+        min-height: 650px;
     }
 
     .hero-content {
-        padding: 100px 8%;
+        padding: 110px 8%;
     }
 
-    .intro {
-        padding: 60px 8%;
+    .hero h1 {
+        font-size: 52px;
     }
 
-    .fact {
+    .hero-content p {
+        font-size: 17px;
+    }
+
+    .about {
+        padding: 75px 8%;
+    }
+
+    .about h2,
+    .biomes h2 {
+        font-size: 35px;
+    }
+
+    .about p {
+        font-size: 17px;
+    }
+
+    .biomes {
+        padding: 75px 7%;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+        row-gap: 45px;
+    }
+
+    .card img {
+        height: 260px;
+    }
+
+    .card-content {
+        padding: 27px;
+    }
+
+    .card h3 {
+        font-size: 27px;
+    }
+
+    .knowledge {
         flex-direction: column;
         text-align: center;
+        padding: 75px 8%;
     }
 
-    .fact-icon {
-        font-size: 75px;
+    .knowledge h2 {
+        font-size: 34px;
+    }
+
+    .planet {
+        font-size: 90px;
     }
 }
