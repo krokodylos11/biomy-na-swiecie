@@ -8,45 +8,40 @@
 
 body {
     font-family: 'Poppins', sans-serif;
-    background: #174b2d;
-    color: white;
+
+    /* ZIELONE TŁO CAŁEJ STRONY */
+    background-color: #14532d !important;
+
+    color: #ffffff;
 }
 
-/* GŁÓWNA CZĘŚĆ STRONY */
+/* NAGŁÓWEK */
 
 .hero {
     min-height: 750px;
 
     background:
-        linear-gradient(
-            90deg,
-            rgba(5, 35, 18, 0.88),
-            rgba(5, 35, 18, 0.25)
-        ),
+        linear-gradient(rgba(5,35,15,.55), rgba(5,35,15,.65)),
         url("https://images.unsplash.com/photo-1448375240586-882707db888b?w=2000")
         center/cover no-repeat;
 }
-
-/* MENU */
 
 nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
-
     padding: 35px 9%;
-
-    background: rgba(8, 39, 21, 0.35);
+    background: rgba(10,55,25,.45);
 }
 
 .logo {
-    font-size: 27px;
+    font-size: 28px;
     font-weight: 800;
 }
 
 nav ul {
     display: flex;
-    gap: 45px;
+    gap: 40px;
     list-style: none;
 }
 
@@ -55,56 +50,47 @@ nav a {
     color: white;
     font-size: 18px;
     font-weight: 600;
-    transition: 0.3s;
 }
 
 nav a:hover {
-    color: #b7ee82;
+    color: #b7ef83;
 }
 
-/* NAPISY GŁÓWNE */
-
 .hero-content {
-    padding: 155px 10%;
+    padding: 160px 10%;
     max-width: 1050px;
 }
 
 .subtitle {
-    color: #c1ee86;
-    font-size: 15px;
+    color: #c1f28b;
+    font-size: 16px;
     font-weight: 800;
     letter-spacing: 4px;
 }
 
 .hero h1 {
-    font-size: clamp(55px, 7vw, 90px);
-    line-height: 1.12;
+    font-size: clamp(55px, 7vw, 88px);
+    line-height: 1.15;
     margin: 25px 0;
-    font-weight: 800;
 }
 
-.hero-content p {
+.hero-content p:not(.subtitle) {
     font-size: 21px;
     line-height: 1.9;
-    max-width: 680px;
-    color: #edf5e9;
+    max-width: 700px;
 }
 
 .button {
     display: inline-block;
     margin-top: 40px;
     padding: 20px 38px;
-
-    background: #b4e879;
-    color: #174326;
-
-    text-decoration: none;
+    background: #b5eb79;
+    color: #174323;
     border-radius: 40px;
-
+    text-decoration: none;
     font-size: 17px;
     font-weight: 800;
-
-    transition: 0.3s;
+    transition: .3s;
 }
 
 .button:hover {
@@ -115,8 +101,8 @@ nav a:hover {
 /* WSTĘP */
 
 .about {
-    background: #205b35;
-    padding: 110px 15%;
+    background: #196b38;
+    padding: 100px 15%;
     text-align: center;
 }
 
@@ -125,161 +111,110 @@ nav a:hover {
     margin: 22px 0;
 }
 
-.about p {
-    font-size: 20px;
-    line-height: 2;
-    color: #e0eee2;
+.about p:not(.subtitle) {
     max-width: 1000px;
     margin: auto;
+    font-size: 21px;
+    line-height: 2;
+    color: #e5f5e6;
 }
 
-/* SEKCJA BIOMÓW */
+/* GALERIA BIOMÓW */
 
 .biomes {
-    background: #174b2d;
+    background: #14532d;
     padding: 110px 9%;
     text-align: center;
 }
 
 .biomes h2 {
     font-size: 48px;
-    margin-top: 22px;
+    margin: 22px 0;
 }
 
 .description {
     font-size: 20px;
-    color: #d3e8d6;
-    margin-top: 18px;
+    color: #d3ebd5;
     margin-bottom: 80px;
 }
 
-/* UKŁAD ZDJĘĆ */
+/* ZDJĘCIA ODDZIELONE ZIELONYM TŁEM */
 
 .cards {
     display: grid;
-
     grid-template-columns: repeat(2, minmax(0, 1fr));
-
-    column-gap: 75px;
+    column-gap: 80px;
     row-gap: 85px;
-
     text-align: left;
 }
 
-/* KARTY */
-
 .card {
-    background: #286b40;
-
+    background: #237a42;
+    border: 2px solid #398b50;
     border-radius: 25px;
     overflow: hidden;
-
-    border: 2px solid rgba(255,255,255,0.12);
-
-    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
-
-    transition: 0.4s;
+    box-shadow: 0 15px 35px rgba(0,0,0,.25);
+    transition: .35s;
 }
 
 .card:hover {
-    transform: translateY(-12px);
-    box-shadow: 0 25px 45px rgba(0,0,0,0.35);
+    transform: translateY(-10px);
+    box-shadow: 0 25px 40px rgba(0,0,0,.35);
 }
 
-/* ZDJĘCIA */
+/* DUŻE ZDJĘCIA */
 
 .card img {
     display: block;
-
     width: 100%;
-    height: 340px;
-
+    height: 350px;
     object-fit: cover;
-
-    transition: 0.5s;
+    transition: .5s;
 }
 
 .card:hover img {
     transform: scale(1.04);
 }
 
-/* TEKST POD ZDJĘCIAMI */
+/* OPISY */
 
 .card-content {
     padding: 38px;
+    background: #237a42;
 }
 
 .tag {
     display: inline-block;
-
-    padding: 10px 17px;
-
+    background: #b9ed94;
+    color: #174b2b;
+    padding: 10px 18px;
     border-radius: 30px;
-
-    font-size: 13px;
+    font-size: 14px;
     font-weight: 800;
-
     margin-bottom: 22px;
 }
 
-.green {
-    background: #c3edb5;
-    color: #18552c;
-}
-
-.orange {
-    background: #ffce99;
-    color: #81400c;
-}
-
-.forest {
-    background: #b8e3c4;
-    color: #185536;
-}
-
-.yellow {
-    background: #f9e89b;
-    color: #775c08;
-}
-
-.blue {
-    background: #b4dcf7;
-    color: #164b78;
-}
-
-.pink {
-    background: #f4bdd0;
-    color: #7d3150;
-}
-
 .card h3 {
-    font-size: 32px;
-    color: #d8f3b9;
+    font-size: 33px;
+    color: #d7f7b2;
     margin-bottom: 20px;
 }
 
 .card p {
-    color: #e0eee3;
+    color: #edf8ed;
     font-size: 18px;
     line-height: 1.9;
 }
 
-/* CIEKAWOSTKI */
+/* CIEKAWOSTKA */
 
 .fact {
-    background: #286b40;
-
-    padding: 105px 12%;
-
+    background: #196b38;
+    padding: 100px 12%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-
     gap: 50px;
-}
-
-.fact-text {
-    max-width: 750px;
 }
 
 .fact h2 {
@@ -287,10 +222,11 @@ nav a:hover {
     margin: 22px 0;
 }
 
-.fact p {
+.fact p:not(.subtitle) {
     font-size: 20px;
     line-height: 2;
-    color: #e2efe4;
+    color: #e5f5e6;
+    max-width: 750px;
 }
 
 .planet {
@@ -300,69 +236,51 @@ nav a:hover {
 /* STOPKA */
 
 footer {
-    background: #0c301c;
+    background: #104725;
     padding: 65px 20px;
     text-align: center;
 }
 
 footer h2 {
-    font-size: 32px;
+    font-size: 33px;
     margin-bottom: 18px;
 }
 
 footer p {
-    color: #d1e2d5;
-    font-size: 17px;
-}
-
-.line {
-    width: 110px;
-    height: 4px;
-    background: #b4e879;
-    margin: 30px auto;
-    border-radius: 5px;
+    font-size: 18px;
+    color: #d7ecd9;
 }
 
 .copyright {
+    margin-top: 25px;
     font-size: 14px;
-    color: #a7c3ae;
 }
 
 /* TABLETY */
 
 @media (max-width: 900px) {
-
     .cards {
-        column-gap: 30px;
+        column-gap: 35px;
         row-gap: 45px;
     }
 
     .card img {
-        height: 260px;
-    }
-
-    nav ul {
-        gap: 20px;
-    }
-
-    .card-content {
-        padding: 25px;
+        height: 270px;
     }
 }
 
 /* TELEFONY */
 
 @media (max-width: 650px) {
-
     nav {
         flex-direction: column;
         gap: 25px;
     }
 
     nav ul {
+        gap: 18px;
         flex-wrap: wrap;
         justify-content: center;
-        gap: 20px;
     }
 
     .hero {
@@ -374,11 +292,7 @@ footer p {
     }
 
     .hero h1 {
-        font-size: 48px;
-    }
-
-    .hero-content p {
-        font-size: 17px;
+        font-size: 49px;
     }
 
     .about {
@@ -388,10 +302,6 @@ footer p {
     .about h2,
     .biomes h2 {
         font-size: 35px;
-    }
-
-    .about p {
-        font-size: 17px;
     }
 
     .biomes {
@@ -407,12 +317,12 @@ footer p {
         height: 270px;
     }
 
-    .card h3 {
-        font-size: 28px;
+    .card-content {
+        padding: 28px;
     }
 
-    .card p {
-        font-size: 16px;
+    .card h3 {
+        font-size: 28px;
     }
 
     .fact {
@@ -422,7 +332,7 @@ footer p {
     }
 
     .fact h2 {
-        font-size: 34px;
+        font-size: 35px;
     }
 
     .planet {
